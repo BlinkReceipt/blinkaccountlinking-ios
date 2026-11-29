@@ -12,7 +12,7 @@ let package = Package(
             targets: ["BlinkAccountLinking", "AccountLinking", "BlinkAccountLinkingWrapper"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/BlinkReceipt/blinkreceipt-ios.git", .upToNextMinor(from: "1.76.0"))
+        .package(url: "https://github.com/BlinkReceipt/blinkreceipt-ios.git", .upToNextMinor(from: "1.77.0"))
     ],
     targets: [
         // Account linking API (BRAccountLinkingManager and friends), built from the BlinkEReceipt sources without the e-receipt part.
