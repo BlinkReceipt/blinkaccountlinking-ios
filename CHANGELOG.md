@@ -8,7 +8,7 @@
 - Ships AccountLinking 3.1.33 (1.0.0 shipped 3.1.32): background collection in hosts without UIScene support, no sign-in with stored credentials in the background (the action ends as authentication failure 1010 and the account is marked for re-authentication), bundled retailer scripts refreshed to the 2026.10.4 over-the-air set.
 
 ### FIXED
-- Background refresh keeps its task alive until the refresh finishes (WindfallCore #412, PUR-2514). Before, iOS could end the task about 40 ms after launch while orders were still being grabbed, so the app lost its background time.
+- Background refresh keeps its task alive until the refresh finishes (WindfallCore #412). Before, iOS could end the task about 40 ms after launch while orders were still being grabbed, so the app lost its background time.
 
 ## 1.0.0
 
